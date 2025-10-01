@@ -1,0 +1,17 @@
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador_de_caixa.Form1.resources
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.csproj.GenerateResource.cache
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.AssemblyInfoInputs.cache
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.AssemblyInfo.cs
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.sourcelink.json
+C:\Users\Aluno\source\repos\Simulador de caixa\bin\Debug\net9.0-windows\Simulador de caixa.exe
+C:\Users\Aluno\source\repos\Simulador de caixa\bin\Debug\net9.0-windows\Simulador de caixa.deps.json
+C:\Users\Aluno\source\repos\Simulador de caixa\bin\Debug\net9.0-windows\Simulador de caixa.runtimeconfig.json
+C:\Users\Aluno\source\repos\Simulador de caixa\bin\Debug\net9.0-windows\Simulador de caixa.dll
+C:\Users\Aluno\source\repos\Simulador de caixa\bin\Debug\net9.0-windows\Simulador de caixa.pdb
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.dll
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\refint\Simulador de caixa.dll
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.pdb
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\Simulador de caixa.genruntimeconfig.cache
+C:\Users\Aluno\source\repos\Simulador de caixa\obj\Debug\net9.0-windows\ref\Simulador de caixa.dll
